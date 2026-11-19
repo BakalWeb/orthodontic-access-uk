@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and keep the link."
+title: "Orthodontic access across the UK by nation and county"
+type: dataset
+authors:
+  - name: "Virtual Consultant Online"
+    website: "https://virtualconsultant.online"
+date-released: "2026-11-09"
+license: CC-BY-4.0
+url: "https://virtualconsultant.online/data/orthodontic-access-uk"
+repository-code: "https://github.com/BakalWeb/orthodontic-access-uk"
+abstract: "Aggregate figures for each UK nation and county: places compared, the share with an orthodontic practice on Virtual Consultant Online's register within five miles, and the median distance to the nearest practice. Not NHS commissioning data."
+keywords:
+  - orthodontics
+  - access to healthcare
+  - United Kingdom
