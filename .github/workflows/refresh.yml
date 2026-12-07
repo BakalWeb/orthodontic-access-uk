@@ -1,0 +1,74 @@
+name: Refresh from source
+
+# Pulls the live dataset from virtualconsultant.online every Monday and, when it has changed, commits it here and mirrors it to
+# Hugging Face. The Hugging Face step needs an HF_TOKEN repository secret (a write token for VirtualConsultantOnline); without it
+# only this repository is updated.
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the live dataset
+        id: fetch
+        run: |
+          set -euo pipefail
+          curl -fsSL -A "orthodontic-access-uk-refresh" -o new.csv https://virtualconsultant.online/data/orthodontic-access-uk.csv
+          curl -fsSL -A "orthodontic-access-uk-refresh" -o new.json https://virtualconsultant.online/data/orthodontic-access-uk.json
+          # Refuse anything that is not the expected CSV (an error page, an empty body).
+          head -n 1 new.csv | grep -q '^level,area,nation,places,' || { echo "Unexpected CSV header"; exit 1; }
+          [ "$(wc -l < new.csv)" -gt 50 ] || { echo "CSV too short"; exit 1; }
+          generated=$(jq -r '.GeneratedUtc' new.json | cut -c1-10)
+          echo "generated=$generated" >> "$GITHUB_OUTPUT"
+          echo "pretty=$(date -d "$generated" '+%-d %B %Y')" >> "$GITHUB_OUTPUT"
+          if cmp -s <(tr -d '\r' < new.csv) <(tr -d '\r' < orthodontic-access-uk.csv); then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit the refresh
+        if: steps.fetch.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          mv new.csv orthodontic-access-uk.csv
+          rm -f new.json
+          sed -i -E "s/^Data last generated: .*\. This repository/Data last generated: ${{ steps.fetch.outputs.pretty }}. This repository/" README.md
+          sed -i -E "s/^date-released: .*/date-released: \"${{ steps.fetch.outputs.generated }}\"/" CITATION.cff
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add orthodontic-access-uk.csv README.md CITATION.cff
+          git commit -m "Refresh: data generated ${{ steps.fetch.outputs.pretty }}"
+          git push
+
+      - name: Mirror to Hugging Face
+        if: steps.fetch.outputs.changed == 'true' && env.HF_TOKEN != ''
+        run: |
+          set -euo pipefail
+          pip install --quiet "huggingface_hub>=0.25"
+          python - <<'PY'
+          import os, re
+          from huggingface_hub import HfApi, hf_hub_download
+          repo = "VirtualConsultantOnline/orthodontic-access-uk"
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          pretty = "${{ steps.fetch.outputs.pretty }}"
+          api.upload_file(path_or_fileobj="orthodontic-access-uk.csv", path_in_repo="orthodontic-access-uk.csv",
+                          repo_id=repo, repo_type="dataset", commit_message=f"Refresh: data generated {pretty}")
+          readme_path = hf_hub_download(repo, "README.md", repo_type="dataset", token=os.environ["HF_TOKEN"])
+          text = open(readme_path, encoding="utf-8").read()
+          line = f"Data last generated: {pretty}."
+          text = re.sub(r"^Data last generated: .*$", line, text, flags=re.M) if "Data last generated:" in text else text.rstrip() + "\n\n" + line + "\n"
+          api.upload_file(path_or_fileobj=text.encode("utf-8"), path_in_repo="README.md",
+                          repo_id=repo, repo_type="dataset", commit_message=f"README: data generated {pretty}")
+          PY
