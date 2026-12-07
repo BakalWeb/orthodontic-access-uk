@@ -40,7 +40,7 @@ Per-area reports with distance bands and the furthest and best-served places are
 - Hugging Face: https://huggingface.co/datasets/VirtualConsultantOnline/orthodontic-access-uk
 - Atom feed of refreshes: https://virtualconsultant.online/data/orthodontic-access-uk.atom
 
-Data last generated: 9 November 2026. This repository is updated when the source dataset is refreshed.
+Data last generated: 2 December 2026. This repository is updated when the source dataset is refreshed.
 
 ## How to cite
 

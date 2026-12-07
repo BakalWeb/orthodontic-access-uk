@@ -1,190 +1,190 @@
 level,area,nation,places,places_with_practice_within_5_miles,pct_places_with_practice_within_5_miles,median_miles_to_nearest_practice,median_practices_within_5_miles,avg_pct_residents_aged_10_to_15
-nation,"England","England",26449,16115,60.9,3.8,2.0,6.7
-nation,"Northern Ireland","Northern Ireland",623,222,35.6,7.3,0.0,
-nation,"Scotland","Scotland",5592,3125,55.9,4.1,1.0,
-nation,"Wales","Wales",3207,1220,38.0,7.8,0.0,6.5
-county,"Aberdeen City","Scotland",60,60,100.0,0.8,50.0,
-county,"Aberdeenshire","Scotland",487,296,60.8,4.3,1.0,
-county,"Anglesey","Wales",139,16,11.5,12.4,0.0,6.3
-county,"Angus","Scotland",168,124,73.8,3.5,3.0,
-county,"Antrim and Newtownabbey","Northern Ireland",26,9,34.6,5.8,0.0,
-county,"Ards and North Down","Northern Ireland",33,13,39.4,6.4,0.0,
-county,"Argyll and Bute","Scotland",405,96,23.7,9.9,0.0,
-county,"Armagh City Banbridge and Craigavon","Northern Ireland",65,36,55.4,4.6,1.0,
-county,"Barnsley","England",98,87,88.8,2.2,4.0,6.9
-county,"Bath and North East Somerset","England",141,77,54.6,4.6,4.0,7.1
-county,"Bedford","England",84,68,81.0,3.0,9.0,7.2
-county,"Blackburn with Darwen","England",56,56,100.0,0.8,11.5,8.4
-county,"Blackpool","England",18,18,100.0,0.6,14.0,6.0
-county,"Blaenau Gwent","Wales",44,9,20.5,6.2,0.0,6.7
-county,"Borough of Bolton","England",73,73,100.0,1.3,14.0,7.6
-county,"Borough of Bury","England",70,70,100.0,0.7,23.0,7.5
-county,"Borough of Halton","England",38,38,100.0,1.0,8.0,7.4
-county,"Borough of Oldham","England",127,127,100.0,1.6,14.0,8.0
-county,"Borough of Rochdale","England",79,79,100.0,1.1,14.0,7.4
-county,"Borough of Stockport","England",58,58,100.0,0.8,24.0,6.8
-county,"Borough of Swindon","England",63,61,96.8,0.9,14.0,7.1
-county,"Borough of Tameside","England",69,69,100.0,0.8,16.0,7.5
-county,"Borough of Thurrock","England",28,28,100.0,1.3,16.0,7.7
-county,"Borough of Torbay","England",28,28,100.0,1.3,8.5,6.6
-county,"Borough of Wigan","England",85,85,100.0,1.1,12.0,7.1
-county,"Bournemouth, Christchurch and Poole Council","England",30,30,100.0,0.6,17.0,6.3
-county,"Bracknell Forest","England",37,37,100.0,1.2,12.0,7.7
-county,"Bradford","England",181,181,100.0,1.0,18.0,8.1
-county,"Bridgend county borough","Wales",75,59,78.7,2.3,3.0,7.0
-county,"Brighton and Hove","England",28,28,100.0,1.2,15.0,6.3
-county,"Buckinghamshire","England",335,269,80.3,2.9,5.0,7.7
-county,"Caerphilly County Borough","Wales",99,98,99.0,1.6,6.0,7.1
-county,"Calderdale","England",109,85,78.0,2.4,7.0,7.1
-county,"Cambridgeshire","England",342,182,53.2,4.9,1.0,7.0
-county,"Cardiff","Wales",52,52,100.0,1.0,19.0,6.1
-county,"Carmarthenshire","Wales",292,74,25.3,8.8,0.0,6.5
-county,"Causeway Coast and Glens","Northern Ireland",96,30,31.2,7.2,0.0,
-county,"Central Bedfordshire","England",145,118,81.4,3.2,5.0,7.0
-county,"Cheshire East","England",271,233,86.0,2.5,7.0,6.4
-county,"Cheshire West and Chester","England",186,135,72.6,3.2,2.0,6.7
-county,"City and Borough of Birmingham","England",111,111,100.0,1.0,33.0,8.2
-county,"City and Borough of Leeds","England",209,209,100.0,0.9,20.0,6.7
-county,"City and Borough of Salford","England",42,42,100.0,0.7,33.0,7.6
-county,"City and Borough of Wakefield","England",136,136,100.0,1.9,12.0,6.7
-county,"City and County of Swansea","Wales",147,120,81.6,2.6,10.0,6.9
-county,"City of Belfast","Northern Ireland",24,24,100.0,0.5,21.0,
-county,"City of Bristol","England",55,55,100.0,0.9,21.0,6.4
-county,"City of Edinburgh","Scotland",118,118,100.0,0.4,106.0,
-county,"City of Kingston upon Hull","England",24,24,100.0,1.1,10.0,6.9
-county,"City of Leicester","England",28,28,100.0,0.8,26.0,7.5
-county,"City of York","England",35,33,94.3,1.8,16.0,5.9
-county,"Clackmannanshire","Scotland",22,22,100.0,1.1,7.0,
-county,"Conwy","Wales",115,51,44.3,6.2,0.0,6.3
-county,"Cornwall","England",986,477,48.4,5.2,0.0,6.3
-county,"County Durham","England",354,246,69.5,3.4,2.0,6.6
-county,"County of Ceredigion","Wales",225,0,0.0,24.4,0.0,6.2
-county,"County of Flintshire","Wales",129,82,63.6,2.9,3.0,6.6
-county,"Coventry","England",55,55,100.0,1.1,15.0,6.6
-county,"Cumbria","England",852,267,31.3,7.3,0.0,6.1
-county,"Darlington","England",43,43,100.0,1.5,7.0,7.4
-county,"Denbighshire","Wales",104,32,30.8,6.9,0.0,6.7
-county,"Derby","England",20,20,100.0,0.8,15.0,6.4
-county,"Derbyshire","England",609,380,62.4,3.7,2.0,6.4
-county,"Derry City and Strabane","Northern Ireland",58,23,39.7,6.7,0.0,
-county,"Devon","England",970,350,36.1,6.9,0.0,6.3
-county,"District of Rutland","England",40,5,12.5,8.6,0.0,6.9
-county,"Doncaster","England",93,78,83.9,3.0,3.0,6.7
-county,"Dorset","England",523,139,26.6,7.5,0.0,6.3
-county,"Dudley","England",67,67,100.0,0.8,28.0,7.5
-county,"Dumfries and Galloway","Scotland",303,159,52.5,4.7,1.0,
-county,"Dundee City","Scotland",17,17,100.0,0.6,38.0,
-county,"East Ayrshire","Scotland",79,66,83.5,1.9,3.0,
-county,"East Dunbartonshire","Scotland",35,35,100.0,0.5,37.0,
-county,"East Lothian","Scotland",92,84,91.3,1.6,5.5,
-county,"East Renfrewshire","Scotland",29,29,100.0,0.4,80.0,
-county,"East Riding of Yorkshire","England",290,88,30.3,6.9,0.0,6.3
-county,"East Sussex","England",378,192,50.8,5.0,1.0,6.8
-county,"Eilean Siar","Scotland",264,71,26.9,9.0,0.0,
-county,"Essex","England",721,496,68.8,3.5,3.0,6.9
-county,"Falkirk","Scotland",90,89,98.9,0.7,23.0,
-county,"Fermanagh and Omagh","Northern Ireland",104,11,10.6,14.3,0.0,
-county,"Fife","Scotland",229,220,96.1,1.5,8.0,
-county,"Gateshead","England",65,65,100.0,1.3,14.0,7.0
-county,"Glasgow City","Scotland",126,126,100.0,0.3,172.0,
-county,"Gloucestershire","England",612,318,52.0,4.9,1.0,6.5
-county,"Greater London","England",973,972,99.9,0.7,38.0,6.8
-county,"Gwynedd","Wales",297,38,12.8,21.9,0.0,6.6
-county,"Hampshire","England",737,544,73.8,3.3,2.0,7.1
-county,"Hartlepool","England",20,20,100.0,1.4,5.5,7.0
-county,"Herefordshire","England",503,117,23.3,8.1,0.0,6.2
-county,"Hertfordshire","England",421,380,90.3,2.0,8.0,7.8
-county,"Highland","Scotland",1220,340,27.9,9.2,0.0,
-county,"Inverclyde","Scotland",46,46,100.0,0.7,15.0,
-county,"Isle of Wight","England",121,55,45.5,5.4,0.0,5.3
+nation,"England","England",26449,22131,83.7,2.2,6.0,6.7
+nation,"Northern Ireland","Northern Ireland",623,252,40.4,6.1,0.0,8.2
+nation,"Scotland","Scotland",5592,3123,55.8,4.1,1.0,6.3
+nation,"Wales","Wales",3207,2585,80.6,2.3,4.0,6.5
+county,"Aberdeen City","Scotland",60,60,100.0,0.8,53.5,7.1
+county,"Aberdeenshire","Scotland",487,296,60.8,4.3,1.0,7.3
+county,"Anglesey","Wales",139,125,89.9,2.6,3.0,6.3
+county,"Angus","Scotland",168,121,72.0,3.5,3.0,6.0
+county,"Antrim and Newtownabbey","Northern Ireland",26,9,34.6,5.8,0.0,7.8
+county,"Ards and North Down","Northern Ireland",33,14,42.4,5.5,0.0,7.5
+county,"Argyll and Bute","Scotland",405,96,23.7,9.9,0.0,5.4
+county,"Armagh City Banbridge and Craigavon","Northern Ireland",65,36,55.4,4.6,1.0,8.9
+county,"Barnsley","England",98,98,100.0,1.1,16.5,6.9
+county,"Bath and North East Somerset","England",141,117,83.0,2.6,16.0,7.1
+county,"Bedford","England",84,80,95.2,2.5,18.0,7.2
+county,"Blackburn with Darwen","England",56,56,100.0,0.7,19.5,8.4
+county,"Blackpool","England",18,18,100.0,0.5,22.0,6.0
+county,"Blaenau Gwent","Wales",44,44,100.0,0.8,14.0,6.7
+county,"Borough of Bolton","England",73,73,100.0,0.7,27.0,7.6
+county,"Borough of Bury","England",70,70,100.0,0.5,41.0,7.5
+county,"Borough of Halton","England",38,38,100.0,0.7,16.0,7.4
+county,"Borough of Oldham","England",127,127,100.0,0.9,33.0,8.0
+county,"Borough of Rochdale","England",79,79,100.0,0.8,27.0,7.4
+county,"Borough of Stockport","England",58,58,100.0,0.5,57.0,6.8
+county,"Borough of Swindon","England",63,63,100.0,0.6,32.0,7.1
+county,"Borough of Tameside","England",69,69,100.0,0.6,36.0,7.5
+county,"Borough of Thurrock","England",28,28,100.0,0.8,35.0,7.7
+county,"Borough of Torbay","England",28,28,100.0,0.8,19.5,6.6
+county,"Borough of Wigan","England",85,85,100.0,0.8,22.0,7.1
+county,"Bournemouth, Christchurch and Poole Council","England",30,30,100.0,0.6,32.0,6.3
+county,"Bracknell Forest","England",37,37,100.0,0.7,31.0,7.7
+county,"Bradford","England",181,181,100.0,0.7,48.0,8.1
+county,"Bridgend county borough","Wales",75,75,100.0,1.0,19.0,7.0
+county,"Brighton and Hove","England",28,28,100.0,0.4,42.0,6.3
+county,"Buckinghamshire","England",335,327,97.6,1.8,14.0,7.7
+county,"Caerphilly County Borough","Wales",99,99,100.0,0.8,26.0,7.1
+county,"Calderdale","England",109,109,100.0,1.0,19.0,7.1
+county,"Cambridgeshire","England",342,288,84.2,2.8,3.0,7.0
+county,"Cardiff","Wales",52,52,100.0,0.4,96.0,6.1
+county,"Carmarthenshire","Wales",292,226,77.4,3.1,3.0,6.5
+county,"Causeway Coast and Glens","Northern Ireland",96,30,31.2,7.2,0.0,7.6
+county,"Central Bedfordshire","England",145,145,100.0,2.0,11.0,7.0
+county,"Cheshire East","England",271,255,94.1,2.2,14.0,6.4
+county,"Cheshire West and Chester","England",186,183,98.4,1.7,10.0,6.7
+county,"City and Borough of Birmingham","England",111,111,100.0,0.5,71.0,8.2
+county,"City and Borough of Leeds","England",209,209,100.0,0.7,50.0,6.7
+county,"City and Borough of Salford","England",42,42,100.0,0.5,66.5,7.6
+county,"City and Borough of Wakefield","England",136,136,100.0,0.9,20.0,6.7
+county,"City and County of Swansea","Wales",147,134,91.2,0.8,39.0,6.9
+county,"City of Belfast","Northern Ireland",24,24,100.0,0.5,21.0,7.1
+county,"City of Bristol","England",55,55,100.0,0.5,50.0,6.4
+county,"City of Edinburgh","Scotland",118,118,100.0,0.4,164.5,6.1
+county,"City of Kingston upon Hull","England",24,24,100.0,0.5,27.5,6.9
+county,"City of Leicester","England",28,28,100.0,0.4,65.0,7.5
+county,"City of York","England",35,35,100.0,1.4,29.0,5.9
+county,"Clackmannanshire","Scotland",22,22,100.0,1.1,8.0,6.1
+county,"Conwy","Wales",115,86,74.8,2.6,3.0,6.3
+county,"Cornwall","England",986,581,58.9,4.2,1.0,6.3
+county,"County Durham","England",354,309,87.3,1.8,6.0,6.6
+county,"County of Ceredigion","Wales",225,110,48.9,5.2,0.0,6.2
+county,"County of Flintshire","Wales",129,129,100.0,1.6,12.0,6.6
+county,"Coventry","England",55,55,100.0,0.5,32.0,6.6
+county,"Cumbria","England",852,586,68.8,3.7,2.0,6.1
+county,"Darlington","England",43,43,100.0,1.3,20.0,7.4
+county,"Denbighshire","Wales",104,84,80.8,2.7,3.0,6.7
+county,"Derby","England",20,20,100.0,0.5,41.0,6.4
+county,"Derbyshire","England",609,597,98.0,1.8,9.0,6.4
+county,"Derry City and Strabane","Northern Ireland",58,23,39.7,6.7,0.0,8.0
+county,"Devon","England",970,681,70.2,3.6,2.0,6.3
+county,"District of Rutland","England",40,28,70.0,4.2,3.0,6.9
+county,"Doncaster","England",93,93,100.0,1.1,19.0,6.7
+county,"Dorset","England",523,289,55.3,4.5,1.0,6.3
+county,"Dudley","England",67,67,100.0,0.7,47.0,7.5
+county,"Dumfries and Galloway","Scotland",303,159,52.5,4.7,1.0,5.8
+county,"Dundee City","Scotland",17,17,100.0,0.6,48.0,7.6
+county,"East Ayrshire","Scotland",79,66,83.5,1.9,3.0,6.3
+county,"East Dunbartonshire","Scotland",35,35,100.0,0.5,39.0,6.8
+county,"East Lothian","Scotland",92,84,91.3,1.6,9.0,7.3
+county,"East Renfrewshire","Scotland",29,29,100.0,0.4,82.0,7.6
+county,"East Riding of Yorkshire","England",290,182,62.8,4.4,1.5,6.3
+county,"East Sussex","England",378,377,99.7,2.1,5.0,6.8
+county,"Eilean Siar","Scotland",264,71,26.9,9.0,0.0,5.9
+county,"Essex","England",721,655,90.8,2.5,6.0,6.9
+county,"Falkirk","Scotland",90,89,98.9,0.7,24.0,7.1
+county,"Fermanagh and Omagh","Northern Ireland",104,15,14.4,9.9,0.0,8.4
+county,"Fife","Scotland",229,221,96.5,1.5,8.0,6.3
+county,"Gateshead","England",65,65,100.0,0.8,39.0,7.0
+county,"Glasgow City","Scotland",126,126,100.0,0.3,176.5,5.9
+county,"Gloucestershire","England",612,502,82.0,2.5,5.0,6.5
+county,"Greater London","England",973,973,100.0,0.3,177.0,6.8
+county,"Gwynedd","Wales",297,194,65.3,3.7,1.0,6.6
+county,"Hampshire","England",737,663,90.0,2.1,7.0,7.1
+county,"Hartlepool","England",20,20,100.0,0.6,17.5,7.0
+county,"Herefordshire","England",503,159,31.6,6.5,0.0,6.2
+county,"Hertfordshire","England",421,420,99.8,1.3,22.0,7.8
+county,"Highland","Scotland",1220,340,27.9,9.2,0.0,5.8
+county,"Inverclyde","Scotland",46,46,100.0,0.7,15.0,6.2
+county,"Isle of Wight","England",121,109,90.1,2.2,3.0,5.3
 county,"Isles of Scilly","England",13,0,0.0,37.2,0.0,5.9
-county,"Kent","England",959,738,77.0,3.4,2.0,7.3
-county,"Kirklees","England",208,178,85.6,2.1,15.0,7.2
-county,"Knowsley","England",28,28,100.0,1.0,13.0,6.7
-county,"Lancashire","England",618,551,89.2,2.0,8.0,6.7
-county,"Leicestershire","England",343,244,71.1,3.8,2.0,6.8
-county,"Lincolnshire","England",760,175,23.0,8.1,0.0,6.2
-county,"Lisburn and Castlereagh","Northern Ireland",28,22,78.6,3.3,4.0,
-county,"Liverpool","England",48,48,100.0,1.2,23.0,6.6
-county,"Luton","England",16,16,100.0,0.8,15.0,8.8
-county,"Manchester","England",49,49,100.0,1.1,33.0,6.9
-county,"Medway","England",43,36,83.7,2.4,14.0,6.8
-county,"Merthyr Tydfil County Borough","Wales",44,42,95.5,1.7,3.0,6.6
-county,"Metropolitan Borough of Wirral","England",45,45,100.0,1.2,18.0,7.0
-county,"Mid Ulster","Northern Ireland",69,13,18.8,8.7,0.0,
-county,"Mid and East Antrim","Northern Ireland",45,24,53.3,4.7,1.0,
-county,"Middlesbrough","England",17,17,100.0,1.1,12.0,8.2
-county,"Midlothian","Scotland",67,65,97.0,0.8,12.0,
-county,"Milton Keynes","England",122,119,97.5,1.2,18.0,8.0
-county,"Monmouthshire","Wales",170,72,42.4,5.5,0.0,6.1
-county,"Moray","Scotland",165,111,67.3,3.8,2.0,
-county,"Neath Port Talbot","Wales",86,73,84.9,3.2,2.0,7.1
-county,"Newcastle upon Tyne","England",47,47,100.0,0.8,18.0,6.6
-county,"Newport","Wales",53,51,96.2,2.0,11.0,6.7
-county,"Newry Mourne and Down","Northern Ireland",75,17,22.7,11.8,0.0,
-county,"Norfolk","England",868,199,22.9,9.0,0.0,6.2
-county,"North Ayrshire","Scotland",94,51,54.3,3.6,1.0,
-county,"North East Lincolnshire","England",39,37,94.9,1.9,5.0,6.5
-county,"North Lanarkshire","Scotland",133,133,100.0,0.6,28.0,
-county,"North Lincolnshire","England",81,41,50.6,4.8,1.0,6.3
-county,"North Northamptonshire","England",114,82,71.9,3.2,3.0,6.7
-county,"North Somerset","England",114,59,51.8,4.8,1.0,7.2
-county,"North Tyneside","England",32,32,100.0,1.8,17.0,7.1
-county,"North Yorkshire","England",935,247,26.4,8.2,0.0,6.2
-county,"Northumberland","England",407,133,32.7,8.4,0.0,6.0
-county,"Nottingham","England",30,30,100.0,0.8,32.0,6.8
-county,"Nottinghamshire","England",321,203,63.2,3.7,1.0,6.6
-county,"Orkney Islands","Scotland",149,29,19.5,8.4,0.0,
-county,"Oxfordshire","England",445,296,66.5,3.8,3.0,7.3
-county,"Pembrokeshire","Wales",329,0,0.0,27.8,0.0,6.4
-county,"Perth and Kinross","Scotland",278,181,65.1,3.9,1.0,
-county,"Peterborough","England",43,37,86.0,2.2,12.0,7.8
-county,"Plymouth","England",57,57,100.0,0.8,14.0,6.4
-county,"Portsmouth","England",22,22,100.0,0.8,15.0,6.7
-county,"Reading","England",8,8,100.0,0.6,20.0,7.7
-county,"Redcar and Cleveland","England",41,22,53.7,4.5,1.0,6.4
-county,"Renfrewshire","Scotland",66,66,100.0,0.6,54.5,
-county,"Rhondda Cynon Taf","Wales",118,112,94.9,3.0,3.0,7.2
-county,"Rotherham","England",79,77,97.5,2.3,7.0,7.0
-county,"Royal Borough of Windsor and Maidenhead","England",55,55,100.0,1.7,10.0,8.1
-county,"Sandwell","England",60,60,100.0,0.8,28.0,8.7
-county,"Sefton","England",25,25,100.0,0.9,8.0,6.3
-county,"Sheffield","England",180,160,88.9,1.7,10.5,7.0
-county,"Shetland Islands","Scotland",218,32,14.7,10.2,0.0,
-county,"Shropshire","England",709,206,29.1,7.6,0.0,6.3
-county,"Sir Powys","Wales",424,16,3.8,19.0,0.0,6.1
-county,"Slough","England",12,12,100.0,0.7,21.0,8.6
-county,"Solihull","England",55,54,98.2,2.5,12.0,7.3
-county,"Somerset","England",854,371,43.4,5.6,0.0,6.6
-county,"South Ayrshire","Scotland",73,54,74.0,2.9,4.0,
-county,"South Gloucestershire","England",139,113,81.3,2.7,4.0,6.6
-county,"South Lanarkshire","Scotland",154,132,85.7,0.9,20.5,
-county,"South Tyneside","England",29,29,100.0,1.2,17.0,6.8
-county,"Southampton","England",32,32,100.0,0.5,19.0,6.3
-county,"Southend-on-Sea","England",14,14,100.0,0.4,11.0,6.9
-county,"St. Helens","England",49,49,100.0,1.2,12.0,6.7
-county,"Staffordshire","England",610,408,66.9,3.6,4.0,6.2
-county,"Stirling","Scotland",87,59,67.8,3.3,1.0,
-county,"Stockton-on-Tees","England",32,32,100.0,1.3,12.0,8.1
-county,"Stoke-on-Trent","England",53,53,100.0,1.2,14.0,7.6
-county,"Suffolk","England",730,196,26.8,7.6,0.0,6.4
-county,"Sunderland","England",74,74,100.0,1.2,8.0,6.7
-county,"Surrey","England",415,369,88.9,1.9,9.0,7.6
-county,"Telford and Wrekin","England",99,85,85.9,1.6,6.0,6.8
-county,"The Scottish Borders","Scotland",212,107,50.5,4.9,1.0,5.0
-county,"Torfaen County Borough","Wales",60,53,88.3,1.5,6.0,6.9
-county,"Trafford","England",30,30,100.0,1.0,28.0,7.6
-county,"Vale of Glamorgan","Wales",99,95,96.0,2.4,4.0,7.1
-county,"Walsall","England",52,52,100.0,1.0,24.0,8.1
-county,"Warrington","England",67,67,100.0,1.5,11.0,7.1
-county,"Warwickshire","England",355,230,64.8,4.0,4.0,6.6
-county,"West Berkshire","England",129,69,53.5,4.5,2.0,8.3
-county,"West Dunbartonshire","Scotland",33,33,100.0,0.6,16.0,
-county,"West Lothian","Scotland",74,74,100.0,1.1,16.0,
-county,"West Northamptonshire","England",203,90,44.3,5.5,0.0,7.0
-county,"West Sussex","England",383,256,66.8,3.5,4.0,7.0
-county,"Wiltshire","England",561,246,43.9,5.5,0.0,6.8
-county,"Wokingham","England",44,41,93.2,2.8,16.0,8.0
-county,"Wolverhampton","England",60,60,100.0,0.7,19.0,8.1
-county,"Worcestershire","England",512,372,72.7,3.4,4.0,6.4
-county,"Wrexham","Wales",108,75,69.4,3.0,4.0,6.7
+county,"Kent","England",959,947,98.7,2.1,7.0,7.3
+county,"Kirklees","England",208,208,100.0,0.8,39.0,7.2
+county,"Knowsley","England",28,28,100.0,0.5,46.5,6.7
+county,"Lancashire","England",618,605,97.9,1.6,14.0,6.7
+county,"Leicestershire","England",343,296,86.3,2.5,6.0,6.8
+county,"Lincolnshire","England",760,413,54.3,4.7,1.0,6.2
+county,"Lisburn and Castlereagh","Northern Ireland",28,22,78.6,3.3,4.0,7.8
+county,"Liverpool","England",48,48,100.0,0.6,56.0,6.6
+county,"Luton","England",16,16,100.0,0.4,32.0,8.8
+county,"Manchester","England",49,49,100.0,0.4,87.0,6.9
+county,"Medway","England",43,43,100.0,1.7,30.0,6.8
+county,"Merthyr Tydfil County Borough","Wales",44,44,100.0,0.5,22.0,6.6
+county,"Metropolitan Borough of Wirral","England",45,45,100.0,0.7,38.0,7.0
+county,"Mid Ulster","Northern Ireland",69,13,18.8,8.7,0.0,8.7
+county,"Mid and East Antrim","Northern Ireland",45,34,75.6,3.8,1.0,7.6
+county,"Middlesbrough","England",17,17,100.0,0.4,29.0,8.2
+county,"Midlothian","Scotland",67,65,97.0,0.8,21.0,6.3
+county,"Milton Keynes","England",122,122,100.0,0.7,33.5,8.0
+county,"Monmouthshire","Wales",170,147,86.5,2.8,7.0,6.1
+county,"Moray","Scotland",165,111,67.3,3.8,2.0,6.5
+county,"Neath Port Talbot","Wales",86,86,100.0,1.2,10.5,7.1
+county,"Newcastle upon Tyne","England",47,47,100.0,0.5,52.0,6.6
+county,"Newport","Wales",53,53,100.0,1.0,39.0,6.7
+county,"Newry Mourne and Down","Northern Ireland",75,32,42.7,5.5,0.0,8.7
+county,"Norfolk","England",868,594,68.4,3.8,1.0,6.2
+county,"North Ayrshire","Scotland",94,51,54.3,3.6,1.0,5.6
+county,"North East Lincolnshire","England",39,39,100.0,1.2,19.0,6.5
+county,"North Lanarkshire","Scotland",133,133,100.0,0.6,30.0,7.1
+county,"North Lincolnshire","England",81,75,92.6,2.7,2.0,6.3
+county,"North Northamptonshire","England",114,110,96.5,2.0,9.0,6.7
+county,"North Somerset","England",114,114,100.0,1.6,9.5,7.2
+county,"North Tyneside","England",32,32,100.0,0.8,41.0,7.1
+county,"North Yorkshire","England",935,562,60.1,4.3,1.0,6.2
+county,"Northumberland","England",407,204,50.1,5.0,1.0,6.0
+county,"Nottingham","England",30,30,100.0,0.4,90.0,6.8
+county,"Nottinghamshire","England",321,285,88.8,2.5,6.0,6.6
+county,"Orkney Islands","Scotland",149,29,19.5,8.4,0.0,6.4
+county,"Oxfordshire","England",445,405,91.0,2.2,7.0,7.3
+county,"Pembrokeshire","Wales",329,249,75.7,3.4,3.0,6.4
+county,"Perth and Kinross","Scotland",278,180,64.7,4.0,1.0,6.7
+county,"Peterborough","England",43,43,100.0,1.4,14.0,7.8
+county,"Plymouth","England",57,57,100.0,0.6,27.0,6.4
+county,"Portsmouth","England",22,22,100.0,0.6,32.5,6.7
+county,"Reading","England",8,8,100.0,0.5,43.5,7.7
+county,"Redcar and Cleveland","England",41,41,100.0,1.1,10.0,6.4
+county,"Renfrewshire","Scotland",66,66,100.0,0.6,56.0,6.6
+county,"Rhondda Cynon Taf","Wales",118,118,100.0,0.9,21.0,7.2
+county,"Rotherham","England",79,79,100.0,0.8,28.0,7.0
+county,"Royal Borough of Windsor and Maidenhead","England",55,55,100.0,1.0,24.0,8.1
+county,"Sandwell","England",60,60,100.0,0.7,51.0,8.7
+county,"Sefton","England",25,25,100.0,0.6,25.0,6.3
+county,"Sheffield","England",180,180,100.0,0.6,44.0,7.0
+county,"Shetland Islands","Scotland",218,32,14.7,10.2,0.0,7.9
+county,"Shropshire","England",709,481,67.8,4.0,2.0,6.3
+county,"Sir Powys","Wales",424,270,63.7,4.2,1.0,6.1
+county,"Slough","England",12,12,100.0,0.5,35.0,8.6
+county,"Solihull","England",55,55,100.0,1.3,25.0,7.3
+county,"Somerset","England",854,740,86.7,2.9,2.0,6.6
+county,"South Ayrshire","Scotland",73,54,74.0,2.9,4.0,6.4
+county,"South Gloucestershire","England",139,136,97.8,1.9,11.0,6.6
+county,"South Lanarkshire","Scotland",154,132,85.7,0.9,21.0,6.3
+county,"South Tyneside","England",29,29,100.0,0.6,37.0,6.8
+county,"Southampton","England",32,32,100.0,0.4,36.0,6.3
+county,"Southend-on-Sea","England",14,14,100.0,0.3,20.0,6.9
+county,"St. Helens","England",49,49,100.0,0.8,28.0,6.7
+county,"Staffordshire","England",610,575,94.3,2.3,7.0,6.2
+county,"Stirling","Scotland",87,59,67.8,3.3,2.0,6.4
+county,"Stockton-on-Tees","England",32,32,100.0,0.7,33.5,8.1
+county,"Stoke-on-Trent","England",53,53,100.0,0.9,25.0,7.6
+county,"Suffolk","England",730,536,73.4,3.5,2.0,6.4
+county,"Sunderland","England",74,74,100.0,0.7,18.0,6.7
+county,"Surrey","England",415,414,99.8,1.2,28.0,7.6
+county,"Telford and Wrekin","England",99,95,96.0,1.3,11.0,6.8
+county,"The Scottish Borders","Scotland",212,109,51.4,4.8,1.0,6.1
+county,"Torfaen County Borough","Wales",60,60,100.0,0.6,21.0,6.9
+county,"Trafford","England",30,30,100.0,0.7,54.5,7.6
+county,"Vale of Glamorgan","Wales",99,99,100.0,1.7,17.0,7.1
+county,"Walsall","England",52,52,100.0,0.8,41.0,8.1
+county,"Warrington","England",67,67,100.0,1.0,24.0,7.1
+county,"Warwickshire","England",355,309,87.0,2.5,8.0,6.6
+county,"West Berkshire","England",129,116,89.9,2.4,9.0,8.3
+county,"West Dunbartonshire","Scotland",33,33,100.0,0.6,16.0,6.4
+county,"West Lothian","Scotland",74,74,100.0,1.1,22.0,7.0
+county,"West Northamptonshire","England",203,176,86.7,2.6,5.0,7.0
+county,"West Sussex","England",383,368,96.1,2.0,11.0,7.0
+county,"Wiltshire","England",561,442,78.8,3.2,3.0,6.8
+county,"Wokingham","England",44,44,100.0,1.1,37.0,8.0
+county,"Wolverhampton","England",60,60,100.0,0.6,36.0,8.1
+county,"Worcestershire","England",512,450,87.9,2.3,7.0,6.4
+county,"Wrexham","Wales",108,102,94.4,1.3,16.0,6.7
