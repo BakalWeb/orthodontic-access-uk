@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: "17 6 * * 1"
   workflow_dispatch:
+    inputs:
+      force_mirror:
+        description: Upload to Hugging Face even if the CSV has not changed
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -53,7 +58,7 @@ jobs:
           git push
 
       - name: Mirror to Hugging Face
-        if: steps.fetch.outputs.changed == 'true' && env.HF_TOKEN != ''
+        if: (steps.fetch.outputs.changed == 'true' || inputs.force_mirror) && env.HF_TOKEN != ''
         run: |
           set -euo pipefail
           pip install --quiet "huggingface_hub>=0.25"
