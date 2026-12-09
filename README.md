@@ -1,5 +1,7 @@
 # Orthodontic access across the UK by nation and county
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25003113.svg)](https://doi.org/10.5281/zenodo.25003113)
+
 How far people in each part of the UK live from an orthodontic practice, summarised by nation and by county or unitary area.
 Published by Virtual Consultant Online. Source page, with per-area reports: https://virtualconsultant.online/data/orthodontic-access-uk
 
@@ -43,6 +45,8 @@ Per-area reports with distance bands and the furthest and best-served places are
 Data last generated: 2 December 2026. This repository is updated when the source dataset is refreshed.
 
 ## How to cite
+
+Archived on Zenodo with the DOI [10.5281/zenodo.25003113](https://doi.org/10.5281/zenodo.25003113), which always points to the latest version. Each release also has its own version DOI on Zenodo.
 
 See `CITATION.cff` (GitHub's "Cite this repository" button uses it), or credit as above.
 
