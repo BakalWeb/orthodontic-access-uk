@@ -1,7 +1,7 @@
 {
   "title": "Orthodontic access across the UK by nation and county",
   "upload_type": "dataset",
-  "description": "<p>For each UK nation and each of 185 counties and NHS areas: the number of places, how many have an orthodontic practice within five miles (straight line), the median distance to the nearest practice, the median number of practices within five miles, and the average share of residents aged 10 to 15.</p><p>Distances are measured to practices in the Virtual Consultant Online practice register, which is built from free public sources and may be incomplete, especially in rural areas. Figures are not a statement about NHS commissioning. Method: https://virtualconsultant.online/about/methodology</p><p>The live, regularly regenerated copy is at https://virtualconsultant.online/data/orthodontic-access-uk</p>",
+  "description": "<p>For each UK nation and each of 185 counties and unitary areas: the number of places, how many have an orthodontic practice within five miles (straight line), the median distance to the nearest practice, the median number of practices within five miles, and the average share of residents aged 10 to 15.</p><p>Distances are measured to practices in the Virtual Consultant Online practice register, which is built from free public sources and may be incomplete, especially in rural areas. Figures are not a statement about NHS commissioning. Method: https://virtualconsultant.online/about/methodology</p><p>The live, regularly regenerated copy is at https://virtualconsultant.online/data/orthodontic-access-uk</p>",
   "creators": [
     {
       "name": "Virtual Consultant Online Ltd"
